@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Auto-Quiz</title>
+
+    <meta name="theme-color" content="#111827">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Auto-Quiz">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div>
+                <small>AUTOMARKEN</small>
+                <h1>🚗 Auto-Quiz</h1>
+            </div>
+
+            <div class="counter">
+                <span id="count">0</span> / 9
+            </div>
+        </header>
+
+        <p class="hint">
+            Tippe eine Marke an, sobald du sie gesehen hast.
+        </p>
+
+        <div id="grid" class="grid"></div>
+
+        <section id="success" class="success hidden">
+            <div>🎉 Alle 9 gesehen!</div>
+
+            <button id="newRound">
+                🔄 Neue Runde
+            </button>
+        </section>
+
+        <button id="shuffle" class="shuffle">
+            🔀 Neu mischen
+        </button>
+
+        <footer>
+            9 zufällige Marken aus 30
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
