@@ -1,0 +1,18 @@
+{
+  "name": "Auto-Quiz – 30 Automarken",
+  "short_name": "Auto-Quiz",
+  "description": "9 zufällige Automarken aus 30 Marken erkennen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
